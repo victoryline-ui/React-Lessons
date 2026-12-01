@@ -152,6 +152,12 @@ const saveEdit = (idToUpdate) => {
   setEditingId(null)    // BINABALIK SA NULL para MANG-OFF ang edit mode at MANG-RESET
 }
 
+---------------new editing example ------------------
+<img width="554" height="395" alt="image" src="https://github.com/user-attachments/assets/ce4107cf-b786-43f8-93ea-a42eb15519a3" />
+<img width="713" height="847" alt="image" src="https://github.com/user-attachments/assets/0e01e959-9397-4496-97f9-6acd371a44b6" />
+<img width="701" height="859" alt="image" src="https://github.com/user-attachments/assets/2cff8c84-1782-428c-b265-1d68bccad616" />
+<img width="826" height="857" alt="image" src="https://github.com/user-attachments/assets/3ef70946-be69-4933-a2b4-bba9f9532bdf" />
+
 
 
 // ─────────────────────────────────────────────────────────────
