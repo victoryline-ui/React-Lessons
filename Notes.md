@@ -158,6 +158,82 @@ const saveEdit = (idToUpdate) => {
 <img width="701" height="859" alt="image" src="https://github.com/user-attachments/assets/2cff8c84-1782-428c-b265-1d68bccad616" />
 <img width="826" height="857" alt="image" src="https://github.com/user-attachments/assets/3ef70946-be69-4933-a2b4-bba9f9532bdf" />
 
+// =========================================================
+// FILE 1: PostItem.jsx (Ang Pinagmulan ng ID)
+// =========================================================
+const PostItem = ({ user, handleDlt, handleEdit }) => {
+  const [isEditing, setIsEditing] = useState(false);
+  const [editTitle, setEditTitle] = useState(user.title);
+
+  const handleSave = () => {
+    if (!editTitle.trim()) return;
+    
+    // [HAKBANG A]: Hawak ng PostItem ang sarili niyang `user` object (hal. user.id = 3).
+    // Pinapadala niya ang `3` pataas sa `handleEdit` ng PostBrain!
+    handleEdit(user.id, editTitle); 
+    
+    setIsEditing(false);
+  };
+
+  return (
+    <li>
+      {isEditing ? (
+        <div>
+          <input value={editTitle} onChange={(e) => setEditTitle(e.target.value)} />
+          <button onClick={handleSave}>Save</button>
+          <button onClick={() => setIsEditing(false)}>Cancel</button>
+        </div>
+      ) : (
+        <>
+          <Link to={`/posts/${user.id}`}>{user.title}</Link>
+          <button onClick={() => setIsEditing(true)}>Edit</button>
+          <button onClick={() => handleDlt(user.id)}>Delete</button>
+        </>
+      )}
+    </li>
+  );
+};
+
+
+// =========================================================
+// FILE 2: PostBrain.jsx (Ang Taga-Salo at Taga-Compare)
+// =========================================================
+const PostBrain = () => {
+  const [post, setPost] = useState([]);
+
+  // [HAKBANG B]: Dito sinasalo ng parameter na `id` ang pinadalang `user.id` (3)!
+  const handleEdit = async (id, newTitle) => {
+    await fetch(`https://jsonplaceholder.typicode.com/posts/${id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ title: newTitle }),
+    });
+
+    // [HAKBANG C]: Iniikot ang buong `post` array.
+    // Bawat ikot, ang `item` ay isang post sa listahan (item #1, #2, #3...)
+    // Dito nagtatagpo ang dalawa: `item.id` (galing sa array) === `id` (pinadala ng PostItem)!
+    setPost(
+      post.map((item) =>
+        item.id === id ? { ...item, title: newTitle } : item
+      )
+    );
+  };
+
+  return (
+    <ul>
+      {/* [PINAGMULAN NG `user`]: Dito unang binigay ni PostBrain ang bawat `user` sa PostItem */}
+      {post.map((user) => (
+        <PostItem
+          key={user.id}
+          user={user}
+          handleDlt={handleDlt}
+          handleEdit={handleEdit}
+        />
+      ))}
+    </ul>
+  );
+};
+
 
 
 // ─────────────────────────────────────────────────────────────
@@ -502,3 +578,9 @@ recap and review for new lesson
 <img width="674" height="653" alt="image" src="https://github.com/user-attachments/assets/495c63c8-e54b-4785-98bd-19fbc2427e67" />
 <img width="835" height="622" alt="image" src="https://github.com/user-attachments/assets/da9fb3e0-06a8-4f81-bc7f-3ef568d8eaab" />
 
+
+------------------------12-3-2026-------------------
+useContext
+<img width="506" height="559" alt="image" src="https://github.com/user-attachments/assets/55c105d0-6259-44b7-abcb-a3acce96ea16" />
+<img width="680" height="472" alt="image" src="https://github.com/user-attachments/assets/19e09398-b7aa-4133-bd63-79a402a92a33" />
+<img width="701" height="439" alt="image" src="https://github.com/user-attachments/assets/2345658c-f3e4-4c47-aafa-77a01bf6ee11" />
