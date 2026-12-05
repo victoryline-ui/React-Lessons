@@ -584,3 +584,8 @@ useContext
 <img width="506" height="559" alt="image" src="https://github.com/user-attachments/assets/55c105d0-6259-44b7-abcb-a3acce96ea16" />
 <img width="680" height="472" alt="image" src="https://github.com/user-attachments/assets/19e09398-b7aa-4133-bd63-79a402a92a33" />
 <img width="701" height="439" alt="image" src="https://github.com/user-attachments/assets/2345658c-f3e4-4c47-aafa-77a01bf6ee11" />
+
+
+
+----------------------12-5-2026----------------------
+custom hook
