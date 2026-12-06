@@ -589,3 +589,25 @@ useContext
 
 ----------------------12-5-2026----------------------
 custom hook
+
+
+
+---------------------12-7-2026------------------
+<img width="635" height="378" alt="image" src="https://github.com/user-attachments/assets/6dabb2a8-050a-482f-a807-6abffdc4cac3" />
+<img width="809" height="729" alt="image" src="https://github.com/user-attachments/assets/028f308d-2cd4-4b1c-92aa-48ea1223d238" />
+<img width="875" height="685" alt="image" src="https://github.com/user-attachments/assets/5d962a2d-81e8-4737-a215-559e773d5cbd" />
+<img width="739" height="496" alt="image" src="https://github.com/user-attachments/assets/d963755a-0384-4016-85bf-e355353e8c02" />
+
+
+-------------------------------------------------------------------------------------------------------------------------------[React Connection & Architecture Cheat Sheet.pdf](https://github.com/user-attachments/files/35952583/React.Connection.Architecture.Cheat.Sheet.pdf)
+[ReactCheatSheet.docx](https://github.com/user-attachments/files/35952568/ReactCheatSheet.docx)
+
+
+
+
+
+
+-----------------DONE---------
+<img width="604" height="313" alt="image" src="https://github.com/user-attachments/assets/85a4ff28-16e3-4a88-b09d-36c4960aee70" />
+
+
